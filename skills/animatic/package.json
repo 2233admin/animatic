@@ -6,6 +6,6 @@
   "description": "Renderer dependencies for the animatic skill",
   "dependencies": {
     "gsap": "3.15.0",
-    "hyperframes": "0.9.41"
+    "hyperframes": "0.9.107"
   }
 }
